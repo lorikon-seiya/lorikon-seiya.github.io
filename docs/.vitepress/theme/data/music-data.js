@@ -4,8 +4,8 @@
  */
 export const playlist = [
     {
-        title: "i really want to stay at your house",
-        artist: "i really want to stay at your house",
+        title: "I really want to stay at your house",
+        artist: "I really want to stay at your house",
         cover: "/IMG_0906.JPG",
         // src: "https://music.163.com/song/media/outer/url?id=441491828.mp3"
     },

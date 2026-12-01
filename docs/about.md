@@ -1,6 +1,9 @@
 ---
 title: About Me
-outline: false
+layout: page
+sidebar: false
+prev: false
+next: false
 ---
 
 <AboutLayout />
