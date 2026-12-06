@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 import Comment from '../ui/Comment.vue'
-import DocCopyright from './DocCopyright.vue'
+// import DocCopyright from './DocCopyright.vue'
 
 const { page } = useData()
 
@@ -14,7 +14,7 @@ const isPost = computed(() =>
 
 <template>
     <template v-if="isPost">
-        <DocCopyright />
+        <!-- <DocCopyright /> -->
         <Comment />
     </template>
 </template>
